@@ -97,10 +97,11 @@ See the section on [`hello everyone`](https://github.com/TobiRourou/Technical-W/
 
 [`hello everyone`](# hello everyone)
 
-[`code`](#code)
+[`code`]
 
 \* Without the backslash, this would be a bullet in an unordered list.
 
 [![“IT’S NOT OVER UNTIL I WIN”X SING FOR THE MOMENT](https://img.youtube.com/vi/0F1k164SE0A/0.jpg)](https://www.youtube.com/watch?v=0F1k164SE0A)
 
 
+# hello 
