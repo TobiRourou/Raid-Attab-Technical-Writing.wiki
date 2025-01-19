@@ -17,11 +17,7 @@ A Domain name is basically your personal identification in the URL. It is what p
 
 <ins>🔴***This is a very important requisite for your website as you won't be able to have your own blog without it***</ins>
 
-    <img width= "500" img src="https://github.com/user-attachments/assets/def7bd6e-b614-4319-9477-0070058d87e3"
-         alt="Domain name">
-
-
-
+<img width= "500" alt="Domain name" img src="https://github.com/user-attachments/assets/def7bd6e-b614-4319-9477-0070058d87e3" />
 
 To know if your domain name is taken, you can use a multitude of search services in the internet like <ins>[Namecheap](https://www.namecheap.com/domains/registration/results/?domain=googlo)<ins/>
  
